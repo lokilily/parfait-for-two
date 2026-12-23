@@ -1,0 +1,31 @@
+食材里有 23 件是扫描的真东西，作者把它们放在 Sketchfab 上，授权都是 CC BY 4.0：可以用、可以改、可以商用，公开放出来要署名。
+授权全文 https://creativecommons.org/licenses/by/4.0/ 。我们改过：减了面、重新烘了贴图、调了颜色和光。2026-12-23 逐件在原站核过。
+
+23 of the ingredients are 3D scans from Sketchfab, licensed CC BY 4.0. Changes made: decimated, textures re-baked, colours and shading adjusted.
+
+straw1：Strawberry — RISD Nature Lab（CC BY 4.0）https://sketchfab.com/3d-models/strawberry-a32a74b2b306478dbece5a79c5e5cf23
+straw2：Strawberry (Jumbo Poly) Freebie — Geug（CC BY 4.0）https://sketchfab.com/3d-models/strawberry-jumbo-poly-freebie-0b9867d98c154737b422fa5afacfc178
+kiwihalf：Chilean Kiwi — mjk（CC BY 4.0）https://sketchfab.com/3d-models/chilean-kiwi-16d913f9f7164119bb0da629d6e9cbd3
+kiwigold：New Zealand Kiwi — mjk（CC BY 4.0）https://sketchfab.com/3d-models/new-zealand-kiwi-0ac51fc23d744b39a59d413a1a9d6eda
+blackb：BlackBerries — 3Dee（CC BY 4.0）https://sketchfab.com/3d-models/blackberries-1f5a007441124311a99d1f6156cb17f7
+raspb：Raspberry — gelmi.com.br（CC BY 4.0）https://sketchfab.com/3d-models/raspberry-0033322379a24798a6875a5cb2de54f5
+blueb：Gourmet Blueberry — inciprocal（CC BY 4.0）https://sketchfab.com/3d-models/gourmet-blueberry-62f6c6368c484dd6a85a2a162133d2e0
+cherry：Cherry — amalie.kma（CC BY 4.0）https://sketchfab.com/3d-models/cherry-76e4c9afe41149558c07945a8a60a548
+figopen：Fig (Ficus carica) — Digital Archive of Natural History (DiNArDa)（CC BY 4.0）https://sketchfab.com/3d-models/fig-ficus-carica-1d4afb668a714188935966d3ee9b2e33
+figtart：Fig tart — alban（CC BY 4.0）https://sketchfab.com/3d-models/fig-tart-72a394cdac1545e29100509a83a3e0c8
+rasptart：desert1 combine — ton14.tarazanov（CC BY 4.0）https://sketchfab.com/3d-models/desert1-combine-5bc1e53cbd044057bfb06dde2d22904e
+choutart：Cake #1 - Maison Alyzée — Emm（CC BY 4.0）https://sketchfab.com/3d-models/cake-1-maison-alyzee-c01b7abbedfa4e49bd25f14c4b2a756a
+mac_red：Hyemworks Macaron — HYEM_WORKS（CC BY 4.0）https://sketchfab.com/3d-models/hyemworks-macaron-2e249da1e3d246689fb837030ee792e1
+puff：Cream puff — Fujihiko Matsumoto（CC BY 4.0）https://sketchfab.com/3d-models/cream-puff-d023e43149234c3a92f34810624439ee
+puffcream：cream puff, ptys — PilotPirx（CC BY 4.0）https://sketchfab.com/3d-models/cream-puff-ptys-f460ab78c38a44d78b14d63a05f06d01
+eclair：Cream filled Eclaire — Ronen（CC BY 4.0）https://sketchfab.com/3d-models/cream-filled-eclaire-34368742f07c48a8bc2404f7feef2fd3
+croiss：Buttercroissant — svnfbgr（CC BY 4.0）https://sketchfab.com/3d-models/buttercroissant-d6892307f73d4959ba36def29430389e
+cookchip：COOKIE — HellO（CC BY 4.0）https://sketchfab.com/3d-models/cookie-5e8abbb3a6154789bfef01635ef689e5
+kipferl：German Christmas Cookie — jtressle（CC BY 4.0）https://sketchfab.com/3d-models/german-christmas-cookie-37403c6b796f423fb3e3bcfad3f86a26
+strawtart：Strawberry tart — alban（CC BY 4.0）https://sketchfab.com/3d-models/strawberry-tart-90d9f12e0bf54f3d833d9db3ad7614bc
+strawslice：Slice of strawberry and raspberry pie — alban（CC BY 4.0）https://sketchfab.com/3d-models/slice-of-strawberry-and-raspberry-pie-9963bb7eeaf346288aed83203174211d
+ispahan：Ispahan inspired macaron cake — Wilfried Fosse（CC BY 4.0）https://sketchfab.com/3d-models/ispahan-inspired-macaron-cake-c4423e51c2fb4a43999fd28c652e7186
+macstack：macarons — angela135（CC BY 4.0）https://sketchfab.com/3d-models/macarons-e2267c11d8bc4bd2b5a63cd8baa941fd
+
+布朗尼、姜饼人和其余食材、杯子、奶油、馅料都是自己画的。
+环境光、石头贴图：Poly Haven、ambientCG（CC0）。字体：思源宋体系、Fraunces、Ballet、Pinyon Script、Bodoni Moda、朱雀仿宋、龙藏体 Long Cang（卡上的手写体，家族名改成 Hua-shou，「以」字用它的「似」重做过；都是 OFL）。

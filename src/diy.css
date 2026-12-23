@@ -1,0 +1,16 @@
+/* 写几句、存图 */
+.xie{position:fixed;inset:0;z-index:12;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:26px;padding:calc(var(--sat) + 13vh) 34px 0;background:rgb(var(--pp));opacity:0;pointer-events:none;transition:opacity .3s}
+.xie.on{opacity:1;pointer-events:auto}.xie:not(.on) *{pointer-events:none}
+.xie input,.xie textarea{width:min(100%,420px);border:0;background:none;outline:0;color:var(--ink);border-radius:0;padding:8px 0;font-family:'Hua-zhuque','DwCjk-sypx','Songti SC',serif;-webkit-user-select:text;user-select:text}
+.xie input{font-size:28px;letter-spacing:.14em;border-bottom:.7px solid var(--dim)}
+.xie textarea{font-size:18px;line-height:1.85;letter-spacing:.06em;resize:none;border-bottom:.7px solid var(--dim)}
+.xie div{display:flex;gap:26px}.xie .t,.cdx .cdy .t{position:static}
+.cdx .cdy{display:flex;gap:26px;margin:14px 0 -14px}
+.kan{position:fixed;inset:0;z-index:13;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgb(var(--pp))}.kan.on{display:flex}
+.kan img{max-width:88vw;max-height:80vh;-webkit-user-select:auto;user-select:auto;-webkit-touch-callout:default}.kan p{margin:0;font-size:13px;letter-spacing:.14em;color:var(--dim)}
+.shv .cun{left:auto;right:18px;transform:none}
+.shv .na{left:auto;right:18px;bottom:auto;top:calc(var(--sat) + 40px);transform:none;opacity:.7}
+.shv .chu{background:none;border:0;cursor:pointer;position:absolute;left:18px;bottom:calc(12px + var(--sab));padding:14px 12px;font-size:12px;letter-spacing:.1em;color:var(--dim);text-decoration:none;pointer-events:auto}
+html:not(.night) :is(.xie .t,.kan p,.shv .chu){font-family:'Hua-zhuque','DwCjk-sypx','Songti SC',serif}
+/* 没打开的那几页，里头的按钮一律点不到 */
+.shv:not(.on) *,.cdx:not(.on) *,.nmx:not(.on) *,.kan:not(.on) *{pointer-events:none!important}

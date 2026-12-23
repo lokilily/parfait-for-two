@@ -1,0 +1,5 @@
+server/settings.env
+server/persona.md
+server/about-us.md
+__pycache__/
+.DS_Store
