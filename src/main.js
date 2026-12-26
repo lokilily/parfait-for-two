@@ -89,7 +89,7 @@ const go=it=>phys.add(it);
 // ———————————— 倒一层 ————————————
 // 往下倒的那一股、那几粒，碰到料就停，不从料里面穿过去
 const 落面=(x=0,z=0)=>{const h=S.items.length||S.strokes.length?P.射([x,60,z],[0,-1,0],o=>o.fx||o.held):null;return Math.max(topH()+S.gy,h&&Math.hypot(x,z)<S.glass.r(S.glass.y1)?h.p[1]:0)};
-let pour=null;const pourStep=dt=>{if(!pour)return;const G=S.glass;pour.t+=dt;const fl0=D[pour.id].fl[pour.v],T0=srcY();pour.head=(pour.head||0)+dt*((T0-topH()-S.gy)*2.6+pour.t*130);const 面y=落面();if(T0-pour.head>面y){if(fl0.t!=='g'){tail=null;stream(T0-pour.head,T0,fl0,1)}else if(Math.random()<.8)grain(fl0,T0);dirty=true;wake();return}const L=pour.L||(pour.L=addLayer(pour.id,pour.v,null,pour.who));L.sp=(L.sp??(S.layers.length>1&&L.t!=='g'?.12:2))+dt*(P.pourK||1)*3.4;const mx=G.y1-.35;const y=L.h1;let A=Math.PI*G.r(y+.05)**2;for(const it of S.items)for(const s of P.Phys.sph(it)){const d=Math.abs(s[1]-S.gy-y);if(d<s[3])A-=Math.PI*(s[3]**2-d*d)*.8}A=Math.max(A,Math.PI*G.r(y+.05)**2*.22,.9);L.h1=Math.min(mx,y+dt*(P.pourK||1)*(L.t==='g'?13:15)/A);if(pour.to&&L.h1>=pour.to){L.h1=pour.to;pour.done=1}if(L.h1>=mx)pour.done=1;dressLayer(L,S.layers.length-1);if(S.layers.length>1&&!pour.under){pour.under=1;dressLayer(S.layers[S.layers.length-2],S.layers.length-2)}dirty=true;wake();
+let pour=null;const pourStep=dt=>{if(!pour)return;if(P.快)dt*=P.快();const G=S.glass;pour.t+=dt;const fl0=D[pour.id].fl[pour.v],T0=srcY();pour.head=(pour.head||0)+dt*((T0-topH()-S.gy)*2.6+pour.t*130);const 面y=落面();if(T0-pour.head>面y){if(fl0.t!=='g'){tail=null;stream(T0-pour.head,T0,fl0,1)}else if(Math.random()<.8)grain(fl0,T0);dirty=true;wake();return}const L=pour.L||(pour.L=addLayer(pour.id,pour.v,null,pour.who));L.sp=(L.sp??(S.layers.length>1&&L.t!=='g'?.12:2))+dt*(P.pourK||1)*3.4;const mx=G.y1-.35;const y=L.h1;let A=Math.PI*G.r(y+.05)**2;for(const it of S.items)for(const s of P.Phys.sph(it)){const d=Math.abs(s[1]-S.gy-y);if(d<s[3])A-=Math.PI*(s[3]**2-d*d)*.8}A=Math.max(A,Math.PI*G.r(y+.05)**2*.22,.9);L.h1=Math.min(mx,y+dt*(P.pourK||1)*(L.t==='g'?13:15)/A);if(pour.to&&L.h1>=pour.to){L.h1=pour.to;pour.done=1}if(L.h1>=mx)pour.done=1;dressLayer(L,S.layers.length-1);if(S.layers.length>1&&!pour.under){pour.under=1;dressLayer(S.layers[S.layers.length-2],S.layers.length-2)}dirty=true;wake();
   // 流下来的那一股
   const top=srcY(),bt=Math.max(L.h1+S.gy,面y);if(L.t==='g'){for(let i=0;i<2;i++)grain(L,top)}
   else stream(bt,top,L)};
@@ -114,7 +114,7 @@ const animate=(dur,f,end)=>{const a={t:0,dur,f,end};anims.push(a);f(0);wake();re
 const ez=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,eo=t=>1-Math.pow(1-t,3);
 const step=P.step=dt=>{// 只推时间
  if(P._等帧&&P._等帧.length){const L=P._等帧;P._等帧=[];for(const f of L)f();wake()}
- for(let i=anims.length-1;i>=0;i--){const a=anims[i];a.t+=dt;const k=Math.min(1,a.t/a.dur);a.f(k);dirty=true;wake();if(k>=1){anims.splice(anims.indexOf(a),1);a.end&&a.end()}}
+ for(let i=anims.length-1;i>=0;i--){const a=anims[i];a.t+=dt*(P.快?P.快():1);const k=Math.min(1,a.t/a.dur);a.f(k);dirty=true;wake();if(k>=1){anims.splice(anims.indexOf(a),1);a.end&&a.end()}}
  if(phys.b.length){phys.step(Math.min(dt,.033));dirty=true;wake()}
  pourStep(dt);if(pour&&pour.done&&pour.auto){const f=pour.auto;endPour();f()}
  for(let i=live.length-1;i>=0;i--){const o=live[i];if(o===strm)continue;if(o.pt){o.t+=dt;o.p=V.a(o.p,V.m(o.vel,dt));o.vel=[o.vel[0]*.96,o.vel[1]-9*dt,o.vel[2]*.96];if(o.t>o.life){live.splice(i,1)}}else{o.vy-=98*dt;o.p=[o.p[0],o.p[1]+o.vy*dt,o.p[2]];o.q=Q.n(Q.mul(Q.ax([.6,.3,.7],dt*7),o.q));if(o.p[1]<(o.end?o.end():0))live.splice(i,1)}dirty=true;wake()}

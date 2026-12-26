@@ -1,6 +1,6 @@
 // 接 AI 的地方：把现在这杯告诉 AI、收稿、校验、照稿做、存下来。外面用的都在 window.PARFAIT 上，写法见 docs/CONNECT.md
 (()=>{const P=window.P,{S,D}=P,C=window.PARFAIT,r=P.r;
-C.names=Object.assign({me:'我',ai:'TA'},C.names);C.version='1.0.0';
+C.names=Object.assign({me:'我',ai:'TA'},C.names);C.version='1.0.1';
 C.setNames=n=>{Object.assign(C.names,n);P.换称呼()};
 // ———————————— 校验：不认得的料、味、样都挑出来，说清有哪些可选 ————————————
 const 盘=['花藤','蕾丝','粉'],形=['圈','弹簧','心','S','弧'];

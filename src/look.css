@@ -84,3 +84,8 @@ html:not(.night):not([data-ban="0"]) .cat b.on{margin:0 9px}
 
 /* 没打开的时候，里头的字也别接手 */
 .shv:not(.on) *,.cdx:not(.on) *,.nmx:not(.on) *{pointer-events:none!important}
+.pad:not(.on) *,.card:not(.on) *,.sel:not(.on) *,.done:not(.on) *,.xie:not(.on) *{pointer-events:none!important}
+/* 夜里那一排类名：能按的地方放宽 */
+html.night .cat b{padding:14px 7px;margin:0 -7px}
+/* 那句提示垫一层纸色，不跟料名、杯脚叠在一起 */
+.say{padding:9px 0;background:linear-gradient(90deg,rgba(var(--pp),0),rgb(var(--pp)) 24%,rgb(var(--pp)) 76%,rgba(var(--pp),0))}
